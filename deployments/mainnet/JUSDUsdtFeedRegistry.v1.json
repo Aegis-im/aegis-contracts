@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "chainId": 1,
+  "config": {
+    "id": "v1",
+    "chainId": 1,
+    "owner": "0x4Fe78eF65BD8EDDED480efaB030BA680646503c8",
+    "mintingAddress": "0xBB0F32D176590faEdC7bc552b7EAD7A86809b520",
+    "usdt": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+    "usdtUsdFeed": "0x3E7d1eAB13ad0104d2750B8863b489D65364e32D",
+    "usdtMintingHeartbeat": 86400,
+    "assets": [
+      {
+        "symbol": "USDC",
+        "address": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+        "feed": "0x8fFfFfd4AfB6115b954Bd326cbe7B4BA576818f6",
+        "feedDescription": "USDC / USD",
+        "minPrice": "98000000",
+        "maxPrice": "102000000",
+        "mintingHeartbeat": 90000
+      }
+    ]
+  },
+  "contracts": {
+    "registry": {
+      "address": "0x73f447B1C5Aed496599D792964b239b4D1AD12aF",
+      "contract": "JUSDUsdtFeedRegistry",
+      "args": [
+        "0x4Fe78eF65BD8EDDED480efaB030BA680646503c8",
+        "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+        "0x3E7d1eAB13ad0104d2750B8863b489D65364e32D",
+        [
+          "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48"
+        ],
+        [
+          "0x8fFfFfd4AfB6115b954Bd326cbe7B4BA576818f6"
+        ],
+        [
+          "98000000"
+        ],
+        [
+          "102000000"
+        ]
+      ],
+      "transactionHash": "0x497db12a209dc7af66e7735e931ffd83f027b6b39a70cfbcd5d73ee3331a3230",
+      "verified": true
+    }
+  }
+}

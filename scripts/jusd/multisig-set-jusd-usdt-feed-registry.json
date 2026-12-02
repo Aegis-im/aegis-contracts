@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "chainId": 1,
+  "meta": {
+    "name": "Bind jUSD to USDT: switch AegisMintingJUSD to JUSDUsdtFeedRegistry",
+    "createdFromSafeAddress": "0x4Fe78eF65BD8EDDED480efaB030BA680646503c8"
+  },
+  "transactions": [
+    {
+      "to": "0xBB0F32D176590faEdC7bc552b7EAD7A86809b520",
+      "value": "0",
+      "data": "0x255ce37a00000000000000000000000073f447b1c5aed496599d792964b239b4d1ad12af",
+      "description": "Price all collateral in USDT through JUSDUsdtFeedRegistry"
+    },
+    {
+      "to": "0xBB0F32D176590faEdC7bc552b7EAD7A86809b520",
+      "value": "0",
+      "data": "0x59c3897d000000000000000000000000dac17f958d2ee523a2206206994597c13d831ec70000000000000000000000000000000000000000000000000000000000015180",
+      "description": "Enable USDT as collateral (heartbeat 86400s) — DEFAULT_ADMIN_ROLE"
+    },
+    {
+      "to": "0xBB0F32D176590faEdC7bc552b7EAD7A86809b520",
+      "value": "0",
+      "data": "0xf431f481000000000000000000000000a0b86991c6218b36c1d19d4a2e9eb0ce3606eb480000000000000000000000000000000000000000000000000000000000015f90",
+      "description": "Set USDC heartbeat to 90000s so it covers both the USDC/USD and USDT/USD feeds"
+    }
+  ]
+}
